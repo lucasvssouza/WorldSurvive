@@ -1,0 +1,12 @@
+com\mycompany\worldsurvive\view\MainView.class
+com\mycompany\worldsurvive\controller\MainController.class
+com\mycompany\worldsurvive\model\DenunciaDAO.class
+com\mycompany\worldsurvive\model\Database.class
+com\mycompany\worldsurvive\model\Denuncia.class
+com\mycompany\worldsurvive\controller\AuthController.class
+com\mycompany\worldsurvive\view\PieChartView.class
+com\mycompany\worldsurvive\App.class
+com\mycompany\worldsurvive\model\Usuario.class
+com\mycompany\worldsurvive\view\LoginView.class
+com\mycompany\worldsurvive\model\UsuarioDAO.class
+com\mycompany\worldsurvive\view\RegisterView.class
